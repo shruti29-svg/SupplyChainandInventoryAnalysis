@@ -1,4 +1,4 @@
-# Supply Chain & Inventory Analytics | Power BI Project
+# Supply Chain & Inventory Analysis | Power BI Project
 
 ## Project Overview
 
